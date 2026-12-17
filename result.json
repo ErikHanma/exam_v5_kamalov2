@@ -1,0 +1,19 @@
+{
+    "task1": {
+        "Scheduled": 8,
+        "Completed": 8,
+        "Canceled": 14
+    },
+    "task2": {
+        "doctor_name": "Dr. Johnson",
+        "total": 547
+    },
+    "task3": {
+        "patient_name": "Jere",
+        "total_cost": 255
+    },
+    "task4": {
+        "department_name": "Cardiology",
+        "averages_cost": 119
+    }
+}
